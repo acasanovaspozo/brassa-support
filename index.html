@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f3f0e9">
+  <meta name="description" content="Brassa support and privacy information. Control your smart mug from your iPhone.">
+  <title>Brassa — Support & Privacy</title>
+  <style>
+    :root { color-scheme: light; --ink:#20211d; --muted:#6f7169; --line:#deddd4; --paper:#f3f0e9; --card:#fffefa; --accent:#a64f32; --sage:#dce4d6; }
+    * { box-sizing:border-box }
+    html { scroll-behavior:smooth }
+    body { margin:0; background:var(--paper); color:var(--ink); font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; }
+    a { color:inherit; text-underline-offset:3px }
+    .wrap { width:min(1100px, calc(100% - 40px)); margin:auto }
+    header { padding:26px 0; display:flex; align-items:center; justify-content:space-between; border-bottom:1px solid var(--line) }
+    .brand { font-size:23px; font-weight:750; letter-spacing:-.04em; text-decoration:none }
+    nav { display:flex; gap:24px; font-size:14px; color:var(--muted) }
+    nav a { text-decoration:none } nav a:hover { color:var(--ink) }
+    .hero { padding:92px 0 74px; display:grid; grid-template-columns:1.2fr .8fr; gap:52px; align-items:center }
+    .eyebrow { color:var(--accent); text-transform:uppercase; letter-spacing:.13em; font-size:12px; font-weight:700 }
+    h1 { max-width:640px; font-size:clamp(42px,7vw,76px); line-height:.99; letter-spacing:-.065em; margin:18px 0 22px }
+    h1 em { color:var(--accent); font-style:normal }
+    .lead { max-width:560px; color:var(--muted); font-size:19px }
+    .cup { min-height:275px; border-radius:28px; background:var(--sage); display:grid; place-items:center; position:relative; overflow:hidden }
+    .cup:before { content:""; width:154px; height:174px; border-radius:28px 28px 48px 48px; background:linear-gradient(115deg,#3c3c37,#151613 72%); box-shadow:inset -13px 0 20px #ffffff12,0 25px 35px #2c302b30; transform:rotate(-7deg) }
+    .cup:after { content:""; position:absolute; width:76px; height:90px; border:14px solid #292a26; border-left:0; border-radius:0 42px 42px 0; margin-left:157px; margin-top:0; transform:rotate(-7deg) }
+    .cup span { position:absolute; bottom:20px; right:22px; color:#56624f; font-size:12px; letter-spacing:.12em; text-transform:uppercase }
+    .cards { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; padding-bottom:88px }
+    .card { background:var(--card); border:1px solid var(--line); border-radius:18px; padding:24px; min-height:180px }
+    .card .num { color:var(--accent); font:700 12px/1.3 inherit; letter-spacing:.1em }
+    h2 { font-size:clamp(30px,4vw,44px); letter-spacing:-.05em; line-height:1.08; margin:12px 0 20px }
+    h3 { font-size:19px; letter-spacing:-.025em; margin:8px 0 }
+    .card p, .content p, .content li { color:var(--muted) }
+    .section { padding:72px 0; border-top:1px solid var(--line) }
+    .section-head { display:grid; grid-template-columns:.8fr 1.2fr; gap:48px; margin-bottom:34px }
+    .content { max-width:720px }
+    .content h3 { margin-top:28px }
+    .content ul { padding-left:20px }
+    .contact { background:#252620; color:#f8f5ec; border-radius:22px; padding:30px; margin:20px 0 0 }
+    .contact p { color:#c7c7bc }
+    .button { display:inline-block; margin-top:10px; padding:12px 18px; border-radius:999px; text-decoration:none; background:#e5a387; color:#221b16; font-weight:700; font-size:14px }
+    footer { padding:28px 0 44px; border-top:1px solid var(--line); display:flex; justify-content:space-between; color:var(--muted); font-size:13px }
+    footer a { margin-left:18px }
+    @media(max-width:760px) { .hero,.section-head { grid-template-columns:1fr; gap:28px } .hero { padding:60px 0 50px } .cup { min-height:230px } .cards { grid-template-columns:1fr; padding-bottom:55px } nav { gap:14px; font-size:13px } header { align-items:flex-start } footer { display:block } footer a { margin:0 14px 0 0 } }
+    @media(max-width:420px) { .wrap { width:min(100% - 28px, 1100px) } .brand { font-size:20px } nav { gap:10px } }
+  </style>
+</head>
+<body>
+  <header class="wrap">
+    <a class="brand" href="#top" aria-label="Brassa home">brassa<span style="color:var(--accent)">.</span></a>
+    <nav aria-label="Main navigation"><a href="#support">Support</a><a href="#privacy">Privacy</a><a href="#ayuda">Ayuda</a><a href="#privacidad">Privacidad</a></nav>
+  </header>
+  <main id="top">
+    <section class="hero wrap">
+      <div><div class="eyebrow">A calmer way to stay in control</div><h1>Your mug,<br><em>at just the right</em><br>temperature.</h1><p class="lead">Brassa brings the essentials together: temperature, battery, heating, and a tea timer, right on your iPhone.</p></div>
+      <div class="cup" role="img" aria-label="Illustration of a smart mug"><span>Made for your daily ritual</span></div>
+    </section>
+    <section class="cards wrap" aria-label="Brassa features">
+      <article class="card"><div class="num">01 / CONNECT</div><h3>One tap to your mug</h3><p>Connect over Bluetooth and check the mug's temperature, battery, and charging status.</p></article>
+      <article class="card"><div class="num">02 / PERSONALIZE</div><h3>Set your comfort zone</h3><p>Adjust the target temperature, heating, and LED color with simple controls.</p></article>
+      <article class="card"><div class="num">03 / ENJOY</div><h3>Take your time</h3><p>Use the tea timer and glance at mug status on your paired Apple Watch.</p></article>
+    </section>
+    <section class="section" id="support"><div class="wrap section-head"><div><div class="eyebrow">We're here to help</div><h2>Brassa support</h2></div><div class="content"><p>Brassa connects to compatible smart mugs over Bluetooth. Keep your iPhone near the mug, turn Bluetooth on, and make sure the mug has power.</p><h3>Having trouble connecting?</h3><ul><li>Bring the mug close to your iPhone and ensure Bluetooth is enabled.</li><li>Close another mug-control app if it is currently connected.</li><li>If the mug has not accepted changes before, finish its initial setup in its manufacturer's app, then close that app and try Brassa again.</li><li>Some features depend on the mug model and firmware.</li></ul><h3>Need more help?</h3><p>Open a support request on GitHub. Please avoid including private or health information in a public issue.</p><div class="contact"><strong>Contact support</strong><p>GitHub Issues is the public support channel for Brassa.</p><a class="button" href="https://github.com/acasanovaspozo/brassa-support/issues">Open a support request ↗</a></div></div></div></section>
+    <section class="section" id="privacy"><div class="wrap section-head"><div><div class="eyebrow">Your data stays yours</div><h2>Privacy policy</h2><p class="content">Last updated: December 11, 2026</p></div><div class="content">
+      <h3>Overview</h3><p>Brassa is an independent companion app for compatible smart mugs. It has no Brassa-operated server, user accounts, ads, analytics, cross-app tracking, or sale or sharing of personal data with third parties.</p>
+      <h3>Bluetooth and mug data</h3><p>Brassa uses Bluetooth Low Energy to connect to your mug. The mug identifier and app preferences are stored on your device to reconnect and restore settings. Temperature, battery, liquid, charging, and LED state are read from or sent to the mug over Bluetooth while connected. Brassa does not send this information to a Brassa server.</p>
+      <h3>Apple Health</h3><p>Brassa does not read Health data. Only when you choose to log caffeine does Brassa write the amount you selected to the Dietary Caffeine type in Apple Health. The suggested amount is an estimate and can be changed. Brassa does not send these entries to a Brassa server. Health entries remain managed in Apple Health.</p>
+      <h3>Apple Watch</h3><p>Brassa shares mug status with your paired Apple Watch through WatchConnectivity and a shared app group so the Watch app and complications can display current mug information.</p>
+      <h3>Notifications</h3><p>Alerts you enable are generated locally on your device. Notification settings are stored locally.</p>
+      <h3>Retention and control</h3><p>You can disconnect your mug in Brassa Settings. Removing Brassa removes its local preferences. Caffeine entries remain in Apple Health until you delete them there.</p>
+      <h3>Contact</h3><p>For privacy questions, contact the developer through the public support channel linked above. Do not post sensitive personal or health information in public.</p>
+    </div></div></section>
+    <section class="section" id="ayuda" lang="es"><div class="wrap section-head"><div><div class="eyebrow">Estamos para ayudarte</div><h2>Ayuda de Brassa</h2></div><div class="content"><p>Brassa se conecta a tazas inteligentes compatibles por Bluetooth. Acerca el iPhone, activa Bluetooth y comprueba que la taza tenga batería.</p><h3>¿No se conecta?</h3><ul><li>Acerca la taza al iPhone y activa Bluetooth.</li><li>Cierra otra app de control si está conectada a la taza.</li><li>Si la taza aún no acepta cambios, completa su configuración inicial con la app del fabricante; después, cierra esa app y prueba Brassa de nuevo.</li><li>Algunas funciones dependen del modelo y el firmware.</li></ul><h3>¿Necesitas más ayuda?</h3><p>Escribe una solicitud de soporte en GitHub. No incluyas datos privados ni de salud en una incidencia pública.</p><a class="button" href="https://github.com/acasanovaspozo/brassa-support/issues">Contactar con soporte ↗</a></div></div></section>
+    <section class="section" id="privacidad" lang="es"><div class="wrap section-head"><div><div class="eyebrow">Tus datos son tuyos</div><h2>Política de privacidad</h2><p class="content">Última actualización: 11 de diciembre de 2026</p></div><div class="content"><h3>Resumen</h3><p>Brassa es una app independiente para controlar tazas inteligentes compatibles. No tiene servidores propios, cuentas de usuario, anuncios, analítica, seguimiento entre apps ni vende o comparte datos personales con terceros.</p><h3>Bluetooth y datos de la taza</h3><p>Brassa usa Bluetooth de bajo consumo para conectarse a la taza. El identificador Bluetooth y las preferencias se guardan en el dispositivo para volver a conectarse y restaurar ajustes. La temperatura, batería, estado del líquido, carga y LED se leen de la taza o se envían a ella por Bluetooth mientras está conectada. Brassa no envía estos datos a servidores propios.</p><h3>Apple Health</h3><p>Brassa no lee datos de Salud. Solo cuando eliges registrar cafeína, Brassa escribe en Apple Health la cantidad que seleccionaste en el tipo Cafeína alimentaria. La cantidad sugerida es una estimación y puedes cambiarla. Brassa no envía estos registros a servidores propios. Los datos permanecen en Apple Health.</p><h3>Apple Watch</h3><p>Brassa comparte el estado de la taza con tu Apple Watch enlazado mediante WatchConnectivity y un grupo compartido para mostrar la información en la app y las complicaciones del reloj.</p><h3>Notificaciones</h3><p>Las alertas que actives se generan localmente en tu dispositivo. Las preferencias se guardan localmente.</p><h3>Conservación y control</h3><p>Puedes desconectar la taza desde Ajustes de Brassa. Si eliminas la app, se borran las preferencias locales. Los registros de cafeína permanecen en Apple Health hasta que los elimines allí.</p><h3>Contacto</h3><p>Para consultas de privacidad, contacta con el desarrollador mediante el canal de soporte público enlazado arriba. No publiques datos personales o de salud en público.</p></div></div></section>
+  </main>
+  <footer class="wrap"><span>© 2026 Brassa · Independent companion app</span><span><a href="#support">Support</a><a href="#privacy">Privacy</a></span></footer>
+</body>
+</html>
